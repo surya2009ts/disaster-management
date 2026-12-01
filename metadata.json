@@ -1,0 +1,6 @@
+{
+  "name": "Disaster Rescue AI",
+  "description": "Agentic AI-Powered Disaster Assessment and Emergency Response System for multi-source satellite/UAV analysis, damage assessment, spatial reasoning, and emergency dispatch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
